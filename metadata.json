@@ -1,0 +1,7 @@
+{
+  "name": "Cozet Solution - Digital Agency",
+  "description": "A premium digital agency website specializing in WordPress, Shopify, and custom web development with a sleek dark theme.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
