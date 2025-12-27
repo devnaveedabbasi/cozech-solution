@@ -63,7 +63,7 @@ const Footer: React.FC = () => {
                 placeholder="Enter your email" 
                 className="w-full bg-zinc-900 border border-zinc-800 rounded-xl px-4 py-3 focus:outline-none focus:border-amber-400"
               />
-              <button className="w-full bg-amber-400 text-black font-bold py-3 rounded-xl hover:bg-amber-500 transition-colors">
+              <button className="w-full bg-amber-400 text-black font-bold py-3 rounded-xl hover:bg-amber-500 transition-colors" aria-label="Subscribe to newsletter">
                 Subscribe Now
               </button>
             </form>

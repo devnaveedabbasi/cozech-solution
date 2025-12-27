@@ -61,12 +61,14 @@ const Hero: React.FC = () => {
             <a 
               href="#contact" 
               className="w-full sm:w-auto px-8 py-4 bg-amber-400 text-black rounded-full font-bold flex items-center justify-center gap-2 hover:bg-amber-500 transition-all transform hover:scale-105 active:scale-95 shadow-lg shadow-amber-400/20"
+              aria-label="Get Free Consultation"
             >
               Get Free Consultation <ArrowRight size={20} />
             </a>
             <a 
               href="#portfolio" 
               className="w-full sm:w-auto px-8 py-4 glass text-white rounded-full font-bold hover:bg-white/10 transition-all border border-white/10"
+              aria-label="View Our Portfolio"
             >
               View Our Portfolio
             </a>
