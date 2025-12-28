@@ -71,13 +71,13 @@ export const PORTFOLIO: PortfolioItem[] = [
     image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=800&auto=format&fit=crop',
     description: 'A premium real estate listing site with advanced filtering and map integration.'
   },
-  {
-    id: 'p2',
-    title: 'Aura Skincare',
-    category: 'Shopify',
-    image: 'https://images.unsplash.com/photo-1556228578-0d85b1a4d571?q=80&w=800&auto=format&fit=crop',
-    description: 'Minimalist e-commerce experience for a luxury skincare brand.'
-  },
+  // {
+  //   id: 'p2',
+  //   title: 'Aura Skincare',
+  //   category: 'Shopify',
+  //   image: 'https://images.unsplash.com/photo-1556228578-0d85b1a4d571?q=80&w=800&auto=format&fit=crop',
+  //   description: 'Minimalist e-commerce experience for a luxury skincare brand.'
+  // },
   {
     id: 'p3',
     title: 'Nexus Dashboard',
